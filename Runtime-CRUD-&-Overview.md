@@ -5,9 +5,9 @@
 ![image](https://github.com/zgoncaloc/Java-Spring/assets/61558231/eab25565-945b-4ebd-8859-eeede8c85096)
 
 
-
 ## DELETE Method:
 This section explains the DELETE HTTP method. 
+
 ![DELETE_localhost](https://github.com/zgoncaloc/Java-Spring/assets/61558231/5c43a203-d9c6-4e6b-8a71-5afa5ea1b541)
 ![DELETE_Postman](https://github.com/zgoncaloc/Java-Spring/assets/61558231/fa14caac-56b8-47f9-b420-5ab3ac01c212)
 
